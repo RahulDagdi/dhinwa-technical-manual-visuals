@@ -6,9 +6,12 @@ This is a plain static website: HTML files only, with no build step and no serve
 ## What is inside
 
 ```
-index.html            Home page: all 22 chapters, search, links
+index.html            Home page: hero, stats and all 22 chapter cards (motion + 3D effects)
 chapters/             One self-contained lesson page per chapter
   safety-chapter-1.html … structural-glazing-acp-chapter-22.html
+assets/cover/         Home page photos: hero.jpg and chapter-01.jpg … chapter-22.jpg
+assets/lesson-ui.css  Lesson page look (cream / green / yellow) shared by all 22 chapters
+assets/lesson-ui.js   Lesson page motion + 3D effects shared by all 22 chapters
 assets/gsap.min.js    Animation library (GSAP 3.12.5), kept locally so lessons work offline
 .nojekyll             Tells GitHub Pages to serve the files as they are
 ```
